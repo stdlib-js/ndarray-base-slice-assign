@@ -44,7 +44,7 @@
     "@stdlib/ndarray-base-shape": "^0.2.3",
     "@stdlib/ndarray-base-slice": "^0.2.3",
     "@stdlib/string-format": "^0.2.3",
-    "@stdlib/types": "^0.5.1",
+    "@stdlib/types": "^0.6.0",
     "@stdlib/error-tools-fmtprodmsg": "^0.2.3"
   },
   "devDependencies": {
@@ -66,8 +66,8 @@
     "@stdlib/ndarray-data-buffer": "^0.2.3",
     "@stdlib/ndarray-dtype": "^0.2.3",
     "@stdlib/ndarray-empty": "^0.3.1",
-    "@stdlib/ndarray-from-scalar": "^0.3.1",
     "@stdlib/ndarray-numel": "^0.2.3",
+    "@stdlib/ndarray-tensor0d-float64": "github:stdlib-js/ndarray-tensor0d-float64#main",
     "@stdlib/ndarray-to-array": "^0.2.2",
     "@stdlib/ndarray-zeros": "^0.3.1",
     "@stdlib/slice-ctor": "^0.2.3",
